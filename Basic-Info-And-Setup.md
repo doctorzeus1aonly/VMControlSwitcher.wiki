@@ -7,7 +7,7 @@ I assume users looking at this (as you have probably already setup OVMF) are fai
 # Setup
 **REQUIRES LINUX/UNIX BASED SYSTEM WITH NETCAT INSTALLED**
 
-Setup is mostly up to user preference, simply open the script and edit the 4 variables (LISTENIP, LISTENPORT, VMNAME, DEVICEXMLS) accordingly and run the script. You can then send "ATTACH", "DETACH" or "EXIT" on the specific port and it should attatch and detach the devices (or exit) from the Virtual Machine (if running). You can do this using netcat or any other packet sending tool.
+Setup is mostly up to user preference, simply open the script and edit the 4 variables (LISTENIP, LISTENPORT, VMNAME, DEVICEXMLS) accordingly and run the script. You can then send "ATTACH", "DETACH" or "EXIT" on the specific port and it should attatch and detach the devices (or exit) from the Virtual Machine (if running). You can do this using netcat or any other packet sending tool. You will also need to run this script with a user account that has permissions to mount and dismount devices from the guest VM
 
 I currently have this script running under a systemd daemon which runs on startup. **This script comes with no security/filtering whatsoever so you will probably want to firewall it accordingly!** I then have my desktop environment (on the host) setup to send "ATTACH" via netcat on a certain key-combo. You can then do the exact same thing with "DETACH" on the guest VM and you will then essentially be able to flick between the two on key-press.
 
