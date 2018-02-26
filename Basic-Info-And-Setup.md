@@ -1,4 +1,4 @@
-This started as a small personal project I thought I would share for those who do PCI Passthrough via OVMF with QEMU. A common issue when using this method is switching keyboard/mouse control from the host to the guest vm so I made this bash script to handle this. Comments etc welcome! :)
+This is a tiny personal project I thought I would share for those who do PCI Passthrough via OVMF with QEMU. A common issue when using this method is switching keyboard/mouse control from the host to the guest vm so I made this bash script to handle this. Comments etc welcome! :)
 
 It is a very simple script that utilized netcat to listen for a "ATTACH", "DETACH" packet signal and will respond accordingly to mount and dismount devices specified in pre-set XML files.
 
